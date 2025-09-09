@@ -1,0 +1,82 @@
+body {
+    background-color: #121212;
+    color: #E0E0E0;
+    font-family: 'Inter', sans-serif;
+}
+
+.container {
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+.card {
+    background-color: #1E1E1E;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    padding: 24px;
+}
+
+/* Custom styles for the to-do list items */
+#list li {
+    position: relative;
+    list-style: none;
+    font-size: 18px;
+    padding: 12px 8px 12px 50px;
+    user-select: none;
+    cursor: pointer;
+    border-bottom: 1px solid #333;
+    display: flex;
+    align-items: center;
+}
+
+#list li:last-child {
+    border-bottom: none;
+}
+
+/* Checkbox styling */
+#list li::before {
+    content: '';
+    position: absolute;
+    left: 16px;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background-color: #333;
+    background-image: url('data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="%23E0E0E0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"%3E%3Cpath d="M22 11.08V12a10 10 0 1 1-5.93-8.64"%3E%3C/path%3E%3Cpath d="M9 11l3 3L22 4"%3E%3C/path%3E%3C/svg%3E');
+    background-size: 0;
+    background-position: center;
+    background-repeat: no-repeat;
+    transition: background-size 0.3s ease;
+}
+
+/* Strikethrough for completed tasks */
+#list li.checked {
+    color: #888;
+    text-decoration: line-through;
+}
+
+#list li.checked::before {
+    background-size: 100%;
+    background-color: #0d9488;
+}
+
+/* Close button for deleting tasks */
+#list li span {
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 40px;
+    height: 40px;
+    font-size: 22px;
+    color: #888;
+    line-height: 40px;
+    text-align: center;
+    border-radius: 50%;
+    transition: background-color 0.2s;
+}
+
+#list li span:hover {
+    background-color: #2a2a2a;
+}

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+    <div class="container">
+        <div class="card">
+            <h2 class="text-3xl font-bold mb-6 text-center">To-Do List</h2>
+            <div class="flex rounded-lg overflow-hidden mb-6">
+                <input type="text" id="taskInput" class="flex-1 bg-gray-700 text-white px-4 py-3 focus:outline-none placeholder-gray-400" placeholder="Add your task">
+                <button id="addButton" class="bg-teal-600 hover:bg-teal-700 text-white font-semibold py-3 px-6 transition-colors">Add</button>
+            </div>
+            
+            <ul id="list" class="space-y-2">
+                <!-- To-do items will be dynamically added here -->
+            </ul>
+        </div>
+    </div>
+
+    <script src="script.js">
+
+    </script>
+</body>
+</html>

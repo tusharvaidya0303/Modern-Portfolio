@@ -1,0 +1,30 @@
+ /* Custom CSS for a clean look */
+ body {
+    background-color: #121212;
+    color: #E0E0E0;
+    font-family: 'Inter', sans-serif;
+    line-height: 1.6;
+}
+
+.gradient-text {
+    background: linear-gradient(to right, #6EE7B7, #3B82F6);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.card {
+    background-color: #1E1E1E;
+    border: 1px solid #333;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+.animated-gradient {
+    background-size: 200% 200%;
+    animation: moveGradient 5s ease infinite;
+}
+
+@keyframes moveGradient {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
